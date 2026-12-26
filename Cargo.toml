@@ -51,3 +51,7 @@ name = "android.permission.WRITE_EXTERNAL_STORAGE"
 
 [[package.metadata.android.uses_permission]]
 name = "android.permission.MANAGE_EXTERNAL_STORAGE"
+
+[package.metadata.android.signing.release]
+path = "release.keystore"
+keystore_password = "rustfilemanager123"
