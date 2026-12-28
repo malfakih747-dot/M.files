@@ -2,15 +2,12 @@
 name = "rust_file_manager"
 version = "2.0.0"
 edition = "2021"
+autobins = false
 description = "World-class, fast, modular file manager for Android & Desktop built in pure Rust"
 
 [lib]
 name = "rust_file_manager"
 crate-type = ["cdylib", "rlib"]
-
-[[bin]]
-name = "rust_file_manager_desktop"
-path = "src/main.rs"
 
 [dependencies]
 egui = "0.28"
